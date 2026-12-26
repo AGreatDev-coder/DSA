@@ -104,15 +104,15 @@ nums = [8, 1, 2, 2, 3]
 
 ---
 
-## Approach 2: Brute Force (My Approach)
+## Approach 2: Brute Force
 
 ### Idea
 
-In this approach, I compare every element of the array with every other element.
+This approach compares every element of the array with every other element.
 
-For each element, I initialize a counter to zero and traverse the entire array. Whenever I find a number smaller than the current element, I increment the counter.
+For each element, a counter is initialized to zero and the entire array is traversed. Whenever a number smaller than the current element is found, the counter is incremented.
 
-After completing the inner loop, I append the count to the result list.
+After completing the inner loop, the count is appended to the result list.
 
 This process is repeated for every element in the original array.
 
@@ -215,6 +215,13 @@ nums = [8, 1, 2, 2, 3]
   - The `count` variable uses constant space.
   - Therefore, auxiliary space complexity is `O(n)`.
 
+### Disadvantages of Brute Force
+
+- **Poor Time Complexity (`O(n²)`):** Due to nested loops, the number of operations grows quadratically with input size.
+- **Unnecessary Repeated Comparisons:** Every element is compared against the entire array again, including itself and duplicate values.
+- **Does Not Scale Well:** For large inputs, execution time becomes significantly slower compared to the `O(n log n)` sorting + HashMap approach and can lead to Time Limit Exceeded (TLE).
+- **Not Preferred in Interviews:** While easy to think of, interviewers generally expect an optimized approach beyond nested loops.
+
 ---
 
 ## Comparison: Brute Force vs Optimal
@@ -241,8 +248,8 @@ nums = [8, 1, 2, 2, 3]
 
 ## Conclusion
 
-I first solved this problem using the Brute Force approach with nested loops, which has `O(n²)` time complexity.
+Both approaches solve the problem correctly, but the **Brute Force** approach uses nested loops (`O(n²)` time complexity), which makes it inefficient for large arrays.
 
-Later, I optimized the solution using Sorting and HashMap, reducing the time complexity to `O(n log n)`.
+The **Sorting + HashMap** approach optimizes the solution to `O(n log n)` time complexity by avoiding redundant comparisons.
 
-This problem helped me understand the importance of optimizing brute force solutions using sorting and hashing techniques.
+This problem highlights why moving beyond brute force using sorting and hashing techniques is important for better performance and scalability.
