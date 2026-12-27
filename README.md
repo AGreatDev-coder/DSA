@@ -30,6 +30,7 @@ This repository is a personal log of my daily LeetCode problem-solving journey. 
 | 7 | [Reverse Integer](https://leetcode.com/problems/reverse-integer/) | Medium | Math, Overflow Check | [Ques_7_lc.md](./Ques_7_lc.md) |
 | 202 | [Happy Number](https://leetcode.com/problems/happy-number/) | Easy | Floyd's Cycle Detection | [Ques_202_lc.md](./Ques_202_lc.md) |
 | 448 | [Find All Numbers Disappeared in an Array](https://leetcode.com/problems/find-all-numbers-disappeared-in-an-array/) | Easy | Frequency Array | [Ques_448_lc.md](./Ques_448_lc.md) |
+| 509 | [Fibonacci Number](https://leetcode.com/problems/fibonacci-number/) | Easy | Recursion, DP | [Ques_509_lc.md](./Ques_509_lc.md) |
 | 1365 | [How Many Numbers Are Smaller Than the Current Number](https://leetcode.com/problems/how-many-numbers-are-smaller-than-the-current-number/) | Easy | Sorting + HashMap | [Ques_1365_lc.md](./Ques_1365_lc.md) |
 
 ---
