@@ -1,0 +1,39 @@
+# Daily DSA Practice
+
+Welcome to my **DSA (Data Structures & Algorithms)** repository!
+
+This repository is a personal log of my daily LeetCode problem-solving journey. Each problem gets its own detailed markdown note covering the problem statement, approach, clean Python implementation, step-by-step explanation, dry run, time/space complexity analysis, and key learnings.
+
+---
+
+## LeetCode Profile
+
+- **Username:** `Tropical_deer`
+- **Profile Link:** [leetcode.com/u/Tropical_deer](https://leetcode.com/u/Tropical_deer/)
+
+---
+
+## What's Inside This Repo?
+
+- **Problem Notes:** Well-structured markdown files named `Ques_<number>_lc.md` for every solved problem.
+- **Clean Solutions:** Python solutions with step-by-step walkthroughs.
+- **Dry Runs:** Trace tables showing how each algorithm works on example inputs.
+- **Complexity Analysis:** Time and space complexity breakdowns for every approach.
+- **Key Learnings:** Takeaways and optimization insights to revise before interviews.
+
+---
+
+## Solved Problems
+
+| # | Problem | Difficulty | Key Concept | Notes |
+| :---: | :--- | :---: | :--- | :---: |
+| 7 | [Reverse Integer](https://leetcode.com/problems/reverse-integer/) | Medium | Math, Overflow Check | [Ques_7_lc.md](./Ques_7_lc.md) |
+| 202 | [Happy Number](https://leetcode.com/problems/happy-number/) | Easy | Floyd's Cycle Detection | [Ques_202_lc.md](./Ques_202_lc.md) |
+| 448 | [Find All Numbers Disappeared in an Array](https://leetcode.com/problems/find-all-numbers-disappeared-in-an-array/) | Easy | Frequency Array | [Ques_448_lc.md](./Ques_448_lc.md) |
+| 1365 | [How Many Numbers Are Smaller Than the Current Number](https://leetcode.com/problems/how-many-numbers-are-smaller-than-the-current-number/) | Easy | Sorting + HashMap | [Ques_1365_lc.md](./Ques_1365_lc.md) |
+
+---
+
+## Goal
+
+Stay consistent with daily DSA practice, strengthen problem-solving intuition, and build a crisp revision reference for coding interviews.
