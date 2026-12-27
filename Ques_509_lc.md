@@ -64,7 +64,7 @@ n = 4
 
 ---
 
-## Approach 1: Recursion
+## Solution (Recursion)
 
 ### Idea
 
@@ -78,17 +78,17 @@ Directly translate the mathematical recurrence relation into a recursive functio
 ```python
 class Solution(object):
     def fib(self, n):
-        if n == 0 or n == 1:
+        if n==0 or n==1:
             return n
 
-        return self.fib(n - 1) + self.fib(n - 2)
+        return self.fib(n-1) + self.fib(n-2)
 ```
 
 ### Step-by-Step Explanation
 
 #### 1. Base Case
 ```python
-if n == 0 or n == 1:
+if n==0 or n==1:
     return n
 ```
 - When `n` is `0`, `F(0) = 0`.
@@ -97,7 +97,7 @@ if n == 0 or n == 1:
 
 #### 2. Recursive Step
 ```python
-return self.fib(n - 1) + self.fib(n - 2)
+return self.fib(n-1) + self.fib(n-2)
 ```
 Breaks the problem into two smaller subproblems and returns their sum until both reach the base cases.
 
@@ -128,68 +128,25 @@ fib(1) fib(0)
 ### Complexity Analysis
 
 - **Time Complexity:** `O(2ⁿ)`
-  - Each call branches into two recursive calls (`fib(n - 1)` and `fib(n - 2)`), creating an exponential recursion tree.
+  - Each call branches into two recursive calls (`fib(n-1)` and `fib(n-2)`), creating an exponential recursion tree.
 - **Space Complexity:** `O(n)`
   - Due to the recursion call stack reaching a maximum depth of `n`.
 
-### Disadvantages of Plain Recursion
+### Note on Performance
 
-- **Exponential Time Complexity (`O(2ⁿ)`):** Even for moderate values of `n`, the number of calls grows very rapidly.
-- **Repeated Subproblems:** Values like `fib(2)` and `fib(1)` are recomputed multiple times instead of being reused.
-- **Extra Call Stack Space (`O(n)`):** Deep recursion consumes stack memory.
-- **Works Only for Small Constraints:** Accepted here because `0 <= n <= 30`; for larger `n`, it would cause Time Limit Exceeded (TLE).
-
----
-
-## Approach 2: Optimal Solution (Iterative / Space-Optimized DP)
-
-### Idea
-
-Since `F(n)` only depends on the previous two values (`F(n - 1)` and `F(n - 2)`), we can compute the sequence iteratively using just two variables in **`O(n)` time** and **`O(1)` space**.
-
-### Python Code
-
-```python
-class Solution(object):
-    def fib(self, n):
-        if n == 0 or n == 1:
-            return n
-
-        prev2, prev1 = 0, 1
-        for _ in range(2, n + 1):
-            curr = prev1 + prev2
-            prev2, prev1 = prev1, curr
-
-        return prev1
-```
-
-### Complexity Analysis
-
-- **Time Complexity:** `O(n)` — single loop from `2` to `n`.
-- **Space Complexity:** `O(1)` — only a constant number of variables are used.
-
----
-
-## Comparison: Recursion vs Iterative DP
-
-| Parameter | Recursion | Iterative DP (Optimal) |
-| :--- | :--- | :--- |
-| **Technique** | Top-down recursive calls | Bottom-up two variables |
-| **Time Complexity** | `O(2ⁿ)` | `O(n)` |
-| **Space Complexity** | `O(n)` (call stack) | `O(1)` |
-| **Repeated Work** | Recomputes subproblems | Each value computed once |
-| **Scalability** | Slow for large `n` | Fast for large `n` |
+- Plain recursion recomputes overlapping subproblems (e.g., `fib(2)` and `fib(1)` are evaluated multiple times).
+- It passes cleanly here because of the small constraint (`0 <= n <= 30`). For larger `n`, **memoization** or **iterative DP** is preferred to achieve `O(n)` time.
 
 ---
 
 ## Key Learnings
 
 - Base cases are essential to terminate recursive calls properly.
-- Naive recursion directly mirrors the recurrence relation but suffers from **overlapping subproblems** (`O(2ⁿ)` time).
-- Keeping only the last two states reduces Fibonacci computation to **`O(n)` time** and **`O(1)` space**.
+- Naive recursion mirrors the recurrence relation directly and is easy to read, but suffers from **overlapping subproblems** (`O(2ⁿ)` time).
+- Understanding the recursion tree makes it clear why repeated subproblems increase time complexity.
 
 ---
 
 ## Conclusion
 
-The recursive solution directly matches the definition of Fibonacci numbers and works cleanly for small inputs (`n <= 30`), while the iterative dynamic programming approach eliminates redundant calls to achieve optimal **`O(n)` time** and **`O(1)` space**.
+This recursive solution directly implements the Fibonacci recurrence relation with clean base cases (`n == 0` and `n == 1`) and works well within the problem's constraint (`0 <= n <= 30`), taking **`O(2ⁿ)` time** and **`O(n)` call stack space**.
