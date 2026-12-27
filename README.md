@@ -31,6 +31,7 @@ This repository is a personal log of my daily LeetCode problem-solving journey. 
 | 26 | [Remove Duplicates from Sorted Array](https://leetcode.com/problems/remove-duplicates-from-sorted-array/) | Easy | Two Pointers | [Ques_26_lc.md](./Ques_26_lc.md) |
 | 50 | [Pow(x, n)](https://leetcode.com/problems/powx-n/) | Medium | Math, Exponentiation | [Ques_50_lc.md](./Ques_50_lc.md) |
 | 74 | [Search a 2D Matrix](https://leetcode.com/problems/search-a-2d-matrix/) | Medium | Binary Search, Matrix | [Ques_74_lc.md](./Ques_74_lc.md) |
+| 75 | [Sort Colors](https://leetcode.com/problems/sort-colors/) | Medium | Counting Sort | [Ques_75_lc.md](./Ques_75_lc.md) |
 | 189 | [Rotate Array](https://leetcode.com/problems/rotate-array/) | Medium | Array, Three Reversals | [Ques_189_lc.md](./Ques_189_lc.md) |
 | 202 | [Happy Number](https://leetcode.com/problems/happy-number/) | Easy | Floyd's Cycle Detection | [Ques_202_lc.md](./Ques_202_lc.md) |
 | 268 | [Missing Number](https://leetcode.com/problems/missing-number/) | Easy | Math (Gauss Sum) | [Ques_268_lc.md](./Ques_268_lc.md) |
