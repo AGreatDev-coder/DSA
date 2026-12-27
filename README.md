@@ -28,6 +28,7 @@ This repository is a personal log of my daily LeetCode problem-solving journey. 
 | # | Problem | Difficulty | Key Concept | Notes |
 | :---: | :--- | :---: | :--- | :---: |
 | 7 | [Reverse Integer](https://leetcode.com/problems/reverse-integer/) | Medium | Math, Overflow Check | [Ques_7_lc.md](./Ques_7_lc.md) |
+| 50 | [Pow(x, n)](https://leetcode.com/problems/powx-n/) | Medium | Math, Exponentiation | [Ques_50_lc.md](./Ques_50_lc.md) |
 | 202 | [Happy Number](https://leetcode.com/problems/happy-number/) | Easy | Floyd's Cycle Detection | [Ques_202_lc.md](./Ques_202_lc.md) |
 | 448 | [Find All Numbers Disappeared in an Array](https://leetcode.com/problems/find-all-numbers-disappeared-in-an-array/) | Easy | Frequency Array | [Ques_448_lc.md](./Ques_448_lc.md) |
 | 509 | [Fibonacci Number](https://leetcode.com/problems/fibonacci-number/) | Easy | Recursion, DP | [Ques_509_lc.md](./Ques_509_lc.md) |
