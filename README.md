@@ -31,6 +31,7 @@ This repository is a personal log of my daily LeetCode problem-solving journey. 
 | 50 | [Pow(x, n)](https://leetcode.com/problems/powx-n/) | Medium | Math, Exponentiation | [Ques_50_lc.md](./Ques_50_lc.md) |
 | 202 | [Happy Number](https://leetcode.com/problems/happy-number/) | Easy | Floyd's Cycle Detection | [Ques_202_lc.md](./Ques_202_lc.md) |
 | 268 | [Missing Number](https://leetcode.com/problems/missing-number/) | Easy | Math (Gauss Sum) | [Ques_268_lc.md](./Ques_268_lc.md) |
+| 283 | [Move Zeroes](https://leetcode.com/problems/move-zeroes/) | Easy | Two Pointers | [Ques_283_lc.md](./Ques_283_lc.md) |
 | 344 | [Reverse String](https://leetcode.com/problems/reverse-string/) | Easy | String, Slicing | [Ques_344_lc.md](./Ques_344_lc.md) |
 | 448 | [Find All Numbers Disappeared in an Array](https://leetcode.com/problems/find-all-numbers-disappeared-in-an-array/) | Easy | Frequency Array | [Ques_448_lc.md](./Ques_448_lc.md) |
 | 509 | [Fibonacci Number](https://leetcode.com/problems/fibonacci-number/) | Easy | Recursion, DP | [Ques_509_lc.md](./Ques_509_lc.md) |
