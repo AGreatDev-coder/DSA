@@ -42,6 +42,7 @@ This repository is a personal log of my daily LeetCode problem-solving journey. 
 | 485 | [Max Consecutive Ones](https://leetcode.com/problems/max-consecutive-ones/) | Easy | Array, Streak Counter | [Ques_485_lc.md](./Ques_485_lc.md) |
 | 509 | [Fibonacci Number](https://leetcode.com/problems/fibonacci-number/) | Easy | Recursion, DP | [Ques_509_lc.md](./Ques_509_lc.md) |
 | 628 | [Maximum Product of Three Numbers](https://leetcode.com/problems/maximum-product-of-three-numbers/) | Easy | Array, Math | [Ques_628_lc.md](./Ques_628_lc.md) |
+| 766 | [Toeplitz Matrix](https://leetcode.com/problems/toeplitz-matrix/) | Easy | Matrix, Diagonal Check | [Ques_766_lc.md](./Ques_766_lc.md) |
 | 1137 | [N-th Tribonacci Number](https://leetcode.com/problems/n-th-tribonacci-number/) | Easy | Iterative DP | [Ques_1137_lc.md](./Ques_1137_lc.md) |
 | 1365 | [How Many Numbers Are Smaller Than the Current Number](https://leetcode.com/problems/how-many-numbers-are-smaller-than-the-current-number/) | Easy | Sorting + HashMap | [Ques_1365_lc.md](./Ques_1365_lc.md) |
 | 1572 | [Matrix Diagonal Sum](https://leetcode.com/problems/matrix-diagonal-sum/) | Easy | Matrix, Single Loop | [Ques_1572_lc.md](./Ques_1572_lc.md) |
