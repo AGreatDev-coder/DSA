@@ -30,6 +30,7 @@ This repository is a personal log of my daily LeetCode problem-solving journey. 
 | 7 | [Reverse Integer](https://leetcode.com/problems/reverse-integer/) | Medium | Math, Overflow Check | [Ques_7_lc.md](./Ques_7_lc.md) |
 | 26 | [Remove Duplicates from Sorted Array](https://leetcode.com/problems/remove-duplicates-from-sorted-array/) | Easy | Two Pointers | [Ques_26_lc.md](./Ques_26_lc.md) |
 | 50 | [Pow(x, n)](https://leetcode.com/problems/powx-n/) | Medium | Math, Exponentiation | [Ques_50_lc.md](./Ques_50_lc.md) |
+| 53 | [Maximum Subarray](https://leetcode.com/problems/maximum-subarray/) | Medium | Kadane's Algorithm | [Ques_53_lc.md](./Ques_53_lc.md) |
 | 74 | [Search a 2D Matrix](https://leetcode.com/problems/search-a-2d-matrix/) | Medium | Binary Search, Matrix | [Ques_74_lc.md](./Ques_74_lc.md) |
 | 75 | [Sort Colors](https://leetcode.com/problems/sort-colors/) | Medium | Counting Sort | [Ques_75_lc.md](./Ques_75_lc.md) |
 | 189 | [Rotate Array](https://leetcode.com/problems/rotate-array/) | Medium | Array, Three Reversals | [Ques_189_lc.md](./Ques_189_lc.md) |
