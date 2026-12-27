@@ -28,6 +28,7 @@ This repository is a personal log of my daily LeetCode problem-solving journey. 
 | # | Problem | Difficulty | Key Concept | Notes |
 | :---: | :--- | :---: | :--- | :---: |
 | 7 | [Reverse Integer](https://leetcode.com/problems/reverse-integer/) | Medium | Math, Overflow Check | [Ques_7_lc.md](./Ques_7_lc.md) |
+| 26 | [Remove Duplicates from Sorted Array](https://leetcode.com/problems/remove-duplicates-from-sorted-array/) | Easy | Two Pointers | [Ques_26_lc.md](./Ques_26_lc.md) |
 | 50 | [Pow(x, n)](https://leetcode.com/problems/powx-n/) | Medium | Math, Exponentiation | [Ques_50_lc.md](./Ques_50_lc.md) |
 | 189 | [Rotate Array](https://leetcode.com/problems/rotate-array/) | Medium | Array, Three Reversals | [Ques_189_lc.md](./Ques_189_lc.md) |
 | 202 | [Happy Number](https://leetcode.com/problems/happy-number/) | Easy | Floyd's Cycle Detection | [Ques_202_lc.md](./Ques_202_lc.md) |
