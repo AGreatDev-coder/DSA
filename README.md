@@ -34,6 +34,7 @@ This repository is a personal log of my daily LeetCode problem-solving journey. 
 | 283 | [Move Zeroes](https://leetcode.com/problems/move-zeroes/) | Easy | Two Pointers | [Ques_283_lc.md](./Ques_283_lc.md) |
 | 344 | [Reverse String](https://leetcode.com/problems/reverse-string/) | Easy | String, Slicing | [Ques_344_lc.md](./Ques_344_lc.md) |
 | 448 | [Find All Numbers Disappeared in an Array](https://leetcode.com/problems/find-all-numbers-disappeared-in-an-array/) | Easy | Frequency Array | [Ques_448_lc.md](./Ques_448_lc.md) |
+| 485 | [Max Consecutive Ones](https://leetcode.com/problems/max-consecutive-ones/) | Easy | Array, Streak Counter | [Ques_485_lc.md](./Ques_485_lc.md) |
 | 509 | [Fibonacci Number](https://leetcode.com/problems/fibonacci-number/) | Easy | Recursion, DP | [Ques_509_lc.md](./Ques_509_lc.md) |
 | 1137 | [N-th Tribonacci Number](https://leetcode.com/problems/n-th-tribonacci-number/) | Easy | Iterative DP | [Ques_1137_lc.md](./Ques_1137_lc.md) |
 | 1365 | [How Many Numbers Are Smaller Than the Current Number](https://leetcode.com/problems/how-many-numbers-are-smaller-than-the-current-number/) | Easy | Sorting + HashMap | [Ques_1365_lc.md](./Ques_1365_lc.md) |
