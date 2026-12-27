@@ -34,6 +34,7 @@ This repository is a personal log of my daily LeetCode problem-solving journey. 
 | 509 | [Fibonacci Number](https://leetcode.com/problems/fibonacci-number/) | Easy | Recursion, DP | [Ques_509_lc.md](./Ques_509_lc.md) |
 | 1137 | [N-th Tribonacci Number](https://leetcode.com/problems/n-th-tribonacci-number/) | Easy | Iterative DP | [Ques_1137_lc.md](./Ques_1137_lc.md) |
 | 1365 | [How Many Numbers Are Smaller Than the Current Number](https://leetcode.com/problems/how-many-numbers-are-smaller-than-the-current-number/) | Easy | Sorting + HashMap | [Ques_1365_lc.md](./Ques_1365_lc.md) |
+| 2733 | [Neither Minimum nor Maximum](https://leetcode.com/problems/neither-minimum-nor-maximum/) | Easy | Array, Min/Max Scan | [Ques_2733_lc.md](./Ques_2733_lc.md) |
 
 ---
 
