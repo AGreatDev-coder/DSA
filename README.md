@@ -36,6 +36,7 @@ This repository is a personal log of my daily LeetCode problem-solving journey. 
 | 75 | [Sort Colors](https://leetcode.com/problems/sort-colors/) | Medium | Counting Sort | [Ques_75_lc.md](./Ques_75_lc.md) |
 | 189 | [Rotate Array](https://leetcode.com/problems/rotate-array/) | Medium | Array, Three Reversals | [Ques_189_lc.md](./Ques_189_lc.md) |
 | 202 | [Happy Number](https://leetcode.com/problems/happy-number/) | Easy | Floyd's Cycle Detection | [Ques_202_lc.md](./Ques_202_lc.md) |
+| 240 | [Search a 2D Matrix II](https://leetcode.com/problems/search-a-2d-matrix-ii/) | Medium | Matrix, Staircase Search | [Ques_240_lc.md](./Ques_240_lc.md) |
 | 268 | [Missing Number](https://leetcode.com/problems/missing-number/) | Easy | Math (Gauss Sum) | [Ques_268_lc.md](./Ques_268_lc.md) |
 | 283 | [Move Zeroes](https://leetcode.com/problems/move-zeroes/) | Easy | Two Pointers | [Ques_283_lc.md](./Ques_283_lc.md) |
 | 344 | [Reverse String](https://leetcode.com/problems/reverse-string/) | Easy | String, Slicing | [Ques_344_lc.md](./Ques_344_lc.md) |
