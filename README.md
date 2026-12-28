@@ -29,6 +29,7 @@ This repository is a personal log of my daily LeetCode problem-solving journey. 
 | :---: | :--- | :---: | :--- | :---: |
 | 7 | [Reverse Integer](https://leetcode.com/problems/reverse-integer/) | Medium | Math, Overflow Check | [Ques_7_lc.md](./Ques_7_lc.md) |
 | 26 | [Remove Duplicates from Sorted Array](https://leetcode.com/problems/remove-duplicates-from-sorted-array/) | Easy | Two Pointers | [Ques_26_lc.md](./Ques_26_lc.md) |
+| 48 | [Rotate Image](https://leetcode.com/problems/rotate-image/) | Medium | Matrix, Reverse + Transpose | [Ques_48_lc.md](./Ques_48_lc.md) |
 | 50 | [Pow(x, n)](https://leetcode.com/problems/powx-n/) | Medium | Math, Exponentiation | [Ques_50_lc.md](./Ques_50_lc.md) |
 | 53 | [Maximum Subarray](https://leetcode.com/problems/maximum-subarray/) | Medium | Kadane's Algorithm | [Ques_53_lc.md](./Ques_53_lc.md) |
 | 73 | [Set Matrix Zeroes](https://leetcode.com/problems/set-matrix-zeroes/) | Medium | Matrix, In-Place Markers | [Ques_73_lc.md](./Ques_73_lc.md) |
